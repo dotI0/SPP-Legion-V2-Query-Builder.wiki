@@ -1,3 +1,5 @@
+# What is this Software?
+
 This software is intended to simplify scripting with SmartAI in TrinityCore based databases. 
 Later versions will include a condition editor that allows conditions to be linked to SmartAI scripts more easily.
 
