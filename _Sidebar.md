@@ -1,5 +1,6 @@
 ## Getting Started
 - [Home](Home)
+- [What is this Software?](What-is-this-Software)
 - [Installation and System Requirements](Installation-and-System-Requirements)
 
 ## Using the Application
