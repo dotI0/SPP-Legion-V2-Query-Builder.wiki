@@ -10,5 +10,6 @@
   - [Event List](Event-List)
     - [Controls](Event-List-Controls)
     - [Declaration Section](Event-List-Declaration)
+    - [Search Dialog](Search-Dialog)
 - [Definition Editor](Definition-Editor)
 - [Settings](Settings-Page)
