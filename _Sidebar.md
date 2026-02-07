@@ -5,3 +5,4 @@
 ## Usage
 - [Overview of the Main Page](Overview-of-the-Main-Page)
 - [Definition Editor](Definition-Editor)
+- [Settings Page](Settings-Page)
