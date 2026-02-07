@@ -7,5 +7,7 @@
   - [Entry Selection](Entry-Selection)
   - [Save States](Save-States)
   - [Database Operations](Database-Operations)
+  - [Event List](Event-List)
+    - [Controls](Event-List-Controls)
 - [Definition Editor](Definition-Editor)
 - [Settings](Settings-Page)
