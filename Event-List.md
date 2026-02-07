@@ -21,6 +21,8 @@ For quick access to additional information, parameter cells can be hovered to di
 
 When the "Fit columns to screen" option is enabled, the width of all columns is adjusted to fit the current screen size. Depending on the number of visible columns, this may result in columns becoming too narrow.
 
+Event links are validated automatically and are highlighted using color indicators if they are not valid.
+
 ## Event List with Collapsed Parameters
 
 <img
