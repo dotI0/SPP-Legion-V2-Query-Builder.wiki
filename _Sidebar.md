@@ -5,5 +5,7 @@
 ## Using the Application
 - [Overview of the Main Page](Overview-of-the-Main-Page)
   - [Entry Selection](Entry-Selection)
+  - [Save States](Save-States)
+  - [Database Operations](Database-Operations)
 - [Definition Editor](Definition-Editor)
 - [Settings](Settings-Page)
