@@ -6,6 +6,8 @@ It provides a detailed overview of all event related information, including Entr
 
 Events are created and edited using context menu actions, which are described in the [Controls](Event-List-Controls) section.
 
+When an event is selected in the Event List, the corresponding entry is automatically selected in the Entry Selection section.
+
 The Event List supports two display modes:
 
 - A compact mode, where all parameters are collapsed into a single column. This mode is intended for smaller displays.
