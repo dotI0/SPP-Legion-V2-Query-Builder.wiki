@@ -9,5 +9,6 @@
   - [Database Operations](Database-Operations)
   - [Event List](Event-List)
     - [Controls](Event-List-Controls)
+    - [Declaration Section](Event-List-Declaration)
 - [Definition Editor](Definition-Editor)
 - [Settings](Settings-Page)
