@@ -3,4 +3,4 @@
 - [Installation and System Requirements](Installation-and-System-Requirements)
 
 ## Usage
-- [Basic Usage](Basic-Usage)
+- [Overview of the Main Page](Overview-of-the-Main-Page)
