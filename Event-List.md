@@ -17,6 +17,8 @@ For quick access to additional information, parameter cells can be hovered to di
 
 <img alt="image" src="https://github.com/user-attachments/assets/b93c6bb9-79e0-44e6-adf9-78605f20be17" style="max-width: 100%; height: auto;" />
 
+When the "Fit columns to screen" option is enabled, the width of all columns is adjusted to fit the current screen size. Depending on the number of visible columns, this may result in columns becoming too narrow.
+
 ## Event List with Collapsed Parameters
 
 <img
