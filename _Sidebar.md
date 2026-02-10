@@ -14,3 +14,6 @@
     - [Search Dialog](Search-Dialog)
 - [Definition Editor](Definition-Editor)
 - [Settings](Settings-Page)
+
+## Tutorials
+- [Creating a Script](Creating-A-Script)
