@@ -78,6 +78,6 @@ This section is used to add new entries to the entry selection.
 
 <img
   alt="Add new entry"
-  src="https://github.com/user-attachments/assets/8a1818bf-dcb1-441c-8e9d-7e0f857215fa"
+  src="https://github.com/user-attachments/assets/8528b76e-2737-46a1-b80b-dd68dbfb87f5"
   style="max-width: 100%; height: auto;"
 />
