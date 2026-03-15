@@ -54,7 +54,7 @@ This section is used to add new entries to the entry selection.
 
 - Timed Action List  
   - Enables adding a Timed Action List for the selected entry.  
-  - Timed Action Lists are not usable on event objects or smart quests.
+  - Timed Action Lists are not usable on event objects, area triggers or smart quests.
   - When enabled, the last two digits must be included in the GUID or Entry field.  
     - If you are not familiar with Timed Action Lists, consult the TrinityCore documentation before using this option.
 
