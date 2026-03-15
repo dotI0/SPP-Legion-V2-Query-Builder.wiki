@@ -49,9 +49,12 @@ This section is used to add new entries to the entry selection.
   - Event objects may not be implemented in all TrinityCore based cores.  
     - If you are not familiar with event objects, it is recommended not to use this option.  
     - Verify that the required database tables exist before using this type.
+  - Smart quests may only be implemented in SPP Legion V2 based cores.  
+    - Verify that the required database columns exist before using this type.
 
 - Timed Action List  
   - Enables adding a Timed Action List for the selected entry.  
+  - Timed Action Lists are not usable on event objects or smart quests.
   - When enabled, the last two digits must be included in the GUID or Entry field.  
     - If you are not familiar with Timed Action Lists, consult the TrinityCore documentation before using this option.
 
