@@ -16,7 +16,7 @@ The Database Operations section provides functions for loading existing events f
 
 <img
   alt="Database operations overview"
-  src="https://github.com/user-attachments/assets/eebe8354-7065-4afa-93f6-cb36c68ba634"
+  src="https://github.com/user-attachments/assets/2b4b7a57-56c2-40e9-b736-24fa940cd789"
   style="max-width: 100%; height: auto;"
 />
 
