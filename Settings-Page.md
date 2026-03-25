@@ -34,7 +34,7 @@ The Settings section allows configuration of database connections and various ap
 
 The software supports multiple database connections. Each database configuration follows the same structure.
 
-### DB1 and DB2
+### DB1, DB2 and DB3
 
 - Enabled  
   - Enables or disables all application functionality related to this database connection.
