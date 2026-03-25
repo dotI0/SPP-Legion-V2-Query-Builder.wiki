@@ -54,6 +54,6 @@ The software supports multiple database connections. Each database configuration
 
 <img
   alt="Settings overview"
-  src="https://github.com/user-attachments/assets/1271a89b-4b7e-49d5-8660-acc4ee512cf1"
+  src="https://github.com/user-attachments/assets/08daae3a-39b5-4278-8b76-4a8160066b86"
   style="max-width: 100%; height: auto;"
 />
