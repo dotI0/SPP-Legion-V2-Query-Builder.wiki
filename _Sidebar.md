@@ -5,16 +5,19 @@
 
 ## Using the Application
 - [Overview of the Main Page](Overview-of-the-Main-Page)
-  - [Entry Selection](Entry-Selection)
   - [Save States](Save-States)
-  - [Database Operations](Database-Operations)
-  - [Event List](Event-List)
-    - [Controls](Event-List-Controls)
-    - [Declaration Section](Event-List-Declaration)
-    - [Search Dialog](Search-Dialog)
-  - [Condition List](Condition-List)
-    - [Declaration Section](Condition-List-Declaration)
-    - [Search Dialog](Search-Dialog)
+  - Smart Scripts
+    - [Entry Selection](Entry-Selection)
+    - [Database Operations](Database-Operations)
+    - [Event List](Event-List)
+      - [Controls](Event-List-Controls)
+      - [Declaration Section](Event-List-Declaration)
+      - [Search Dialog](Search-Dialog)
+  - Conditions
+    - [Database Operations](Condition-Database-Operations)
+    - [Condition List](Condition-List)
+      - [Declaration Section](Condition-List-Declaration)
+      - [Search Dialog](Search-Dialog)
 - [Definition Editor](Definition-Editor)
 - [Settings](Settings-Page)
 
