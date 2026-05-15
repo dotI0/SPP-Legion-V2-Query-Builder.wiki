@@ -2,7 +2,7 @@
 
 This section is the primary editing area for events. All events are created and edited here.
 
-It provides dedicated tabs for parameters related to events, actions, targets, conditions (not implemented yet), and additional settings such as comments. The panel can be resized to a compact or expanded view using the `>>>` and `<<<` buttons to accommodate different screen sizes.
+It provides dedicated tabs for parameters related to events, actions, targets, conditions, and additional settings such as comments. The panel can be resized to a compact or expanded view using the `>>>` and `<<<` buttons to accommodate different screen sizes.
 
 If a field is left empty, it is automatically set to the default value `0`.  
 Changes can be discarded or saved using the controls located below the declaration section.
