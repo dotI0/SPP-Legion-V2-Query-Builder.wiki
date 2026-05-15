@@ -22,7 +22,7 @@ The Database Operations section provides functions for loading existing events f
 
 ## Import Events to Selected Entry from Database
 
-This function allows importing events from the `smart_script` table and linked conditions from the `condition` table into the currently selected entry.
+This function allows importing events from the `smart_script` table and linked conditions from the `conditions` table into the currently selected entry.
 
 - Events can be imported from any entry. The entry ID, GUID, and type do not need to match the selected entry.
 - All fields except "Name or Alias" must be filled as described in the [Entry Selection](Entry-Selection#add-new-entries) section.
