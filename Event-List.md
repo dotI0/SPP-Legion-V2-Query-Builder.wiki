@@ -2,11 +2,11 @@
 
 The Event List displays all events associated with the entries selected in the Entry Selection section.
 
-It provides a detailed overview of all event related information, including Entry or GUID, Source Type, ID, Link, Event Type, and additional parameters. The structure of the Event List closely matches the layout of the `smart_scripts` database table.
+It provides a detailed overview of all event-related information, including Entry or GUID, Source Type, ID, Link, Event Type, and additional parameters. The structure of the Event List closely matches the layout of the `smart_scripts` database table except for the last column, which shows the amount of linked conditions to the event. 
 
 Events are created and edited using context menu actions, which are described in the [Controls](Event-List-Controls) section.
 
-Events can be opened for editing by double clicking them in the Event List. Depending on where the double click occurs, the corresponding tab in the Declaration section is opened automatically.
+Events can be opened for editing by double-clicking them in the Event List. Depending on where the double click occurs, the corresponding tab in the Declaration section is opened automatically.
 
 When an event is selected in the Event List, the corresponding entry is automatically selected in the Entry Selection section.
 
@@ -15,7 +15,7 @@ The Event List supports two display modes:
 - A compact mode, where all parameters are collapsed into a single column. This mode is intended for smaller displays.
 - An expanded mode, where each parameter is displayed in its own column, matching the structure of the database table.
 
-For quick access to additional information, parameter cells can be hovered to display tooltips containing the relevant documentation for each parameter.
+For quick access to additional information, parameter cells can be hovered over to display tooltips containing the relevant documentation for each parameter.
 
 <img alt="image" src="https://github.com/user-attachments/assets/b93c6bb9-79e0-44e6-adf9-78605f20be17" style="max-width: 100%; height: auto;" />
 
