@@ -6,13 +6,13 @@ The Database Operations section provides functions for loading existing events f
 
 - Import Events to selected Entry from ...  
   - These buttons require correctly configured database connections in the [Settings](Settings-Page) section.  
-  - Imports existing SmartAI events from a database into the currently selected entry.  
+  - Imports existing SmartAI events and exiting conditions from a database into the currently selected entry.  
   - See the detailed description below.
 
 - Generate SQL Code  
   - Opens a window that allows the generated SQL update query to be reviewed and copied to the clipboard.  
-  - The generated query replaces all existing SmartAI scripts for the selected entries in the database with the events currently defined in the application.  
-  - The query also ensures that the required SmartAI related fields are set correctly in the corresponding `_template` tables.
+  - The generated query replaces all existing SmartAI scripts and linked conditions for the selected entries in the database with the events currently defined in the application.  
+  - The query also ensures that the required SmartAI-related fields are set correctly in the corresponding `_template` tables.
 
 <img
   alt="Database operations overview"
@@ -22,7 +22,7 @@ The Database Operations section provides functions for loading existing events f
 
 ## Import Events to Selected Entry from Database
 
-This function allows importing events from the `smart_script` table into the currently selected entry.
+This function allows importing events from the `smart_script` table and linked conditions from the `condition` table into the currently selected entry.
 
 - Events can be imported from any entry. The entry ID, GUID, and type do not need to match the selected entry.
 - All fields except "Name or Alias" must be filled as described in the [Entry Selection](Entry-Selection#add-new-entries) section.
