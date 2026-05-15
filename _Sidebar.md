@@ -13,7 +13,6 @@
     - [Declaration Section](Event-List-Declaration)
     - [Search Dialog](Search-Dialog)
   - [Condition List](Condition-List)
-    - [Controls](Condition-List-Controls)
     - [Declaration Section](Condition-List-Declaration)
     - [Search Dialog](Search-Dialog)
 - [Definition Editor](Definition-Editor)
