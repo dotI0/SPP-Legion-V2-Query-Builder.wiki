@@ -107,7 +107,104 @@ Changes can be discarded or saved using the controls located below the declarati
 
 ### Conditions
 
-This section is not implemented yet.
+The condition list displays all conditions currently assigned to the selected Smart Script event.
+
+- Add
+  - Opens the Set Condition Type window.
+  - The configured condition is added to the condition list after pressing Set.
+
+- Delete
+  - Removes the selected condition from the condition list.
+  - Only the selected condition row is deleted.
+
+- Double-Click Entry
+  - Opens the selected condition for editing
+
+<img
+  alt="Linked Condition Table"
+  src="https://github.com/user-attachments/assets/621c7a9c-0fa4-4ca6-860d-3f65b51da8a5"
+  style="max-width: 100%; height: auto;"
+/>
+
+The Set Condition Type window is used to create or edit a single condition for the currently selected Smart Script event.
+
+After pressing Set, the configured condition is added to the condition list of the Smart Script Conditions tab.
+
+#### Condition Type
+
+The Condition Type section defines which condition check should be used.
+
+- Condition Type
+  - The condition type ID can be entered manually if known.
+  - Pressing Accept confirms the entered value.
+
+- Search / Change
+  - Opens the condition type search dialog.
+  - This can be used to search for a condition type instead of entering the numeric ID manually.
+
+- Comment
+  - Displays the documentation comment for the selected condition type.
+
+- Warning
+  - Displays additional warnings for the selected condition type.
+
+#### Condition Values
+
+The ConditionValue fields define the parameters used by the selected condition type.
+
+Depending on the selected condition type, some fields may be enabled or disabled automatically.
+
+#### Additional
+
+The Additional section contains values that are not direct condition parameters but are still part of the condition entry.
+
+ElseGroup:
+
+Defines the else group of the condition.
+Conditions with the same ElseGroup are evaluated together. Different ElseGroups can be used to create alternative valid condition sets.
+If no special else grouping is required, this value should remain `0`.
+
+ConditionTarget:
+
+Defines which object the condition should be checked against.
+
+- Invoker
+  - Uses the invoker as the condition target.
+  - This is the default target for many SmartAI-related conditions.
+
+- Object
+  - Uses the object as the condition target.
+  - This is only useful for conditions where the object target is valid.
+
+ScriptName:
+
+Optional script name value.
+
+Negative Condition:
+
+Inverts the result of the condition.
+
+
+#### Buttons
+
+- Cancel
+  - Closes the window without applying changes.
+
+- Set
+  - Applies the configured condition.
+  - The condition is added to the condition list or updates the currently edited condition, depending on how the window was opened.
+
+#### Input Validation
+
+Input fields may use color feedback to indicate whether the current value is valid.
+
+If a value field is left empty and the condition supports a default value, the value `0` is used.
+
+<img
+  alt="Condition Type Selection"
+  src="https://github.com/user-attachments/assets/b74a087d-906d-49a9-9b61-7a55a06bfb99"
+  style="max-width: 100%; height: auto;"
+/>
 
 ### Other
 
