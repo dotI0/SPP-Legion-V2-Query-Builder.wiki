@@ -16,7 +16,7 @@ Tab selection for the different application areas.
 - Definitions  
   Area for editing documentation related to SmartAI and condition source types, including events, actions, targets, condition source types, and condition types.
 - Settings  
-  Area for configuring database connections and other application related settings.
+  Area for configuring database connections and other application-related settings.
 
 ## Green Rectangle
 
@@ -38,7 +38,8 @@ Main event list for the currently loaded entries.
 Main area for editing the selected event line or creating a new one.
 
 - All relevant settings for events, actions, and target parameters are configured here for the currently edited or newly created event.
-- Context sensitive documentation is provided throughout the interface to support a seamless scripting workflow.
+- Context-sensitive documentation is provided throughout the interface to support a seamless scripting workflow.
+- Conditions can be set for the currently edited or newly created event.
 
 <img
   alt="Main window overview"
