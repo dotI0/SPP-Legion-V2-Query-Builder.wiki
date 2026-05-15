@@ -1,6 +1,7 @@
 # What is this Software?
 
 This software is intended to simplify scripting with SmartAI in TrinityCore-based databases. 
+
 It also includes a condition editor that allows conditions to be linked to SmartAI scripts more easily.
 
 The software includes TrinityCore documentation, with a primary focus on SPP V2 Legion, and provides an efficient way to assemble scripts through a graphical interface without the need to consult multiple documentation sources line by line.
