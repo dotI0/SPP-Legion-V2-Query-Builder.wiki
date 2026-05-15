@@ -1,4 +1,4 @@
-# Event, Action and Target Declaration
+# Event, Action, Target, Conditions and Other Declarations
 
 This section is the primary editing area for events. All events are created and edited here.
 
