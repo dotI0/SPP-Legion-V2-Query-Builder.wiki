@@ -8,9 +8,9 @@ Tab selection for the different application areas.
 
 - Query Builder
   - Smart Scripts  
-    Main area for creating and editing SmartAI scripts.
+    Main area for creating and editing SmartAI scripts and linked conditions.
   - Conditions  
-    Main area for creating and editing conditions. This feature is currently under development.
+    Main area for creating and editing standalone conditions.
   - Search  
     Provides simple search functions for accessing documentation without creating scripts.
 - Definitions  
