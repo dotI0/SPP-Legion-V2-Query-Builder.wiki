@@ -116,5 +116,3 @@ Available condition sets may include examples such as:
 After selecting a condition set, the related conditions are inserted into the Condition List and can be edited like manually created conditions.
 
 Condition sets are a convenience feature and do not replace manual condition editing. If additional condition sets are required, they can be requested as a feature request through the issue section.
-
-This tool is in an alpha state and may contain bugs. Feel free to submit bug reports and feature requests in the issues section.
