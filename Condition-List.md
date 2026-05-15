@@ -4,7 +4,7 @@ The Condition List displays all conditions currently loaded in the Conditions se
 
 It provides a detailed overview of all condition-related information, including Source Type, Source Group, Source Entry, Source ID, Else Group, Condition Type, Condition Target, Condition Values, Negative Condition, Error Text ID, Script Name, and Comment. The structure of the Condition List closely matches the layout of the `conditions` database table.
 
-Conditions are created and edited using context menu actions, which are described in the [Controls](Condition-List-Controls) section.
+Conditions are created and edited using context menu actions, which are described down below.
 
 Conditions can be opened for editing by double-clicking them in the Condition List. Depending on where the double click occurs, the corresponding tab in the Source, Condition and Comment Declaration section is opened automatically.
 
