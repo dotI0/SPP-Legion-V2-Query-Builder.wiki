@@ -20,3 +20,4 @@
       - [Search Dialog](Search-Dialog)
 - [Definition Editor](Definition-Editor)
 - [Settings](Settings-Page)
+
