@@ -93,6 +93,10 @@ The Condition List context menu provides the main editing actions for condition 
   - Opens the selected condition for editing.
   - The condition values are loaded into the Source, Condition and Comment Declaration section.
 
+- Duplicate
+  - Opens a new condition with the values of the selected condition for editing.
+  - The condition values are loaded into the Source, Condition and Comment Declaration section.
+
 - Delete
   - Removes the selected condition from the Condition List.
 
