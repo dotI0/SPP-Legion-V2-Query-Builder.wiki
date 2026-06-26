@@ -16,6 +16,11 @@ Depending on which column is double-clicked, the matching declaration tab is ope
 
 If a field is left empty, the default value `0` is used.
 
+Changes can be discarded or saved using the controls below the declaration section or by using the corresponding keyboard shortcuts.
+
+Save: Shift+Enter
+Discard: Shift+Escape
+
 ## Source
 
 <img width="897" height="616" alt="image" src="https://github.com/user-attachments/assets/bd62480c-d946-463a-92c5-248404101c2a" />
